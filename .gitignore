@@ -1,0 +1,9 @@
+node_modules/
+target/
+Cargo.lock
+*.wasm
+*_opt.wasm
+.env
+.env.*
+*.cache.json
+npm-debug.log*
